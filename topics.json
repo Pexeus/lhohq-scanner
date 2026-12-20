@@ -1,0 +1,19 @@
+{
+  "_comment": "Topic -> list of terms. A term is matched case-insensitively as a whole word or phrase; end it with * for a prefix (e.g. surveil*). Edit freely, then run: node search.js build",
+  "intelligence-agencies": ["cia", "nsa", "fbi", "mi6", "mi5", "kgb", "nro", "langley", "central intelligence agency", "national security agency", "intelligence community", "stay-behind", "gladio", "o&i"],
+  "surveillance": ["surveil*", "echelon", "tempest", "calea", "wiretap*", "deep packet inspection", "carnivore", "prism", "mainway", "eavesdrop*", "patriot act", "warrantless", "fisa", "signals intelligence", "sigint"],
+  "mind-control": ["mkultra", "mk-ultra", "mind control", "behavior modification", "behaviour modification", "synthetic telepathy", "transcranial", "neurolinguistic", "neuro-linguistic", "elf", "psychotronic*", "remote viewing", "frank olson", "brainwash*", "haarp", "directed energy"],
+  "ufo-space": ["ufo*", "uap", "unidentified aerial", "extraterrestrial*", "alien*", "mufon", "stephenville", "roswell", "1991 vg", "fermi paradox", "gamma-ray burst*", "von braun", "nasa", "disclosure", "greer"],
+  "finance-scandal": ["libor", "federal reserve", "bernanke", "paulson", "geithner", "geitner", "enron", "worldcom", "tarp", "insider trading", "wall street", "goldman", "bailout", "securities and exchange"],
+  "9-11": ["9/11", "911", "september 11", "wtc", "wtc 7", "world trade center", "controlled demolition", "pentagon"],
+  "sex-crime-allegations": ["epstein", "mar-a-lago", "pedophil*", "dutroux", "trafficking", "sex tape", "massage"],
+  "secret-societies-occult": ["mason*", "freemason*", "illuminati", "bohemian grove", "skull and bones", "le cercle", "knights of malta", "p2", "occult", "satan*", "lucifer*", "hermetic", "gnostic*", "alchemy", "pythagorean", "kek", "lvx", "l.v.x."],
+  "military-weapons": ["socom", "drone*", "nuclear", "biowarfare", "biological weapon*", "plum island", "electronic warfare", "nonlethal", "non-lethal", "radar", "army war college", "air university", "infowar*", "information operations", "cyberwar*", "psyop*"],
+  "politics-figures": ["bush", "cheney", "rumsfeld", "clinton", "hillary", "obama", "trump", "koch", "kissinger", "gannon"],
+  "media-propaganda": ["propaganda", "cnn", "fox news", "wall street journal", "advertis*", "zeitgeist", "television", "manufacturing consent", "media"],
+  "civil-liberties": ["civil libert*", "jury nullification", "constitution", "bill of rights", "first amendment", "fourth amendment", "freedom of", "habeas corpus", "rendition", "torture"],
+  "health-chemicals": ["morgellons", "chemtrail*", "red rain", "lyme", "fluoride", "cocaine", "opioid*", "medicine", "physician*", "ohio chemical", "east palestine"],
+  "persona-network": ["lhohq", "l.h.o.h.q", "laughing horse*", "orifice", "applied chaos dynamics", "acdca", "america jones", "ambrose mnemopolous", "komendat", "libera res publica", "in numeris artem", "exemplar fragmentorum", "octagon", "liberarium", "telemarketers are spies"],
+  "technology-ai": ["artificial intelligence", "neural network*", "hnet", "holographic", "botnet*", "blockchain", "memetic*", "algorithm*", "virtual world*", "metaverse", "second life", "captology"],
+  "art-cinema": ["video", "cinema", "film", "super 8", "duchamp", "l.h.o.o.q", "propaganda archive"]
+}

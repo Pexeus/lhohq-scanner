@@ -1,1 +1,14 @@
 node_modules
+.DS_Store
+# large or regenerable crawl data
+crawl-data/html/
+crawl-data/wayback/html/
+crawl-data/lhohq.db
+crawl-data/state.json
+crawl-data/state.json.tmp
+crawl-data/*.log
+crawl-data/wayback/*.log
+# hold private third-party contact details copied from the site
+crawl-data/content.jsonl
+crawl-data/wayback/content.jsonl
+analysis/html_mining.json

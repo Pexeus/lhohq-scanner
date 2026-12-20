@@ -1,0 +1,18 @@
+lhohq.info A 69.163.178.14 
+www.lhohq.info A 69.163.178.14 
+octagon.lhohq.info A 69.163.180.247 
+phonograph.lhohq.info A 69.163.182.27 
+symbology.lhohq.info A 69.163.179.110 
+orifice.lhohq.info A 69.163.176.206 
+kek-ordo-salutis.lhohq.info A 69.163.183.143 
+in-numeris-artem.lhohq.info A 69.163.178.14 
+dirty-francis.lhohq.info A 69.163.177.215 
+lhohq.info NS ns2.dreamhost.com. ns3.dreamhost.com. ns1.dreamhost.com. 
+lhohq.info MX 0 mx1.mailchannels.net. 0 mx2.mailchannels.net. 
+lhohq.info TXT "v=spf1 mx include:netblocks.dreamhost.com include:relay.mailchannels.net -all" 
+lhohq.info SOA ns1.dreamhost.com. hostmaster.dreamhost.com. 2026120503 20672 600 1814400 60 
+lhohq.info CAA 
+_dmarc TXT 
+PTR 69.163.178.14 apache2-argon.pdx1-shared-a1-32.dreamhost.com.
+appliedchaosdynamicscontrolassociation.net A 69.163.182.27  NS ns3.dreamhost.com. ns1.dreamhost.com. ns2.dreamhost.com. 
+appliedchaosdynamicscontrolassociation.info A  NS ns3.dreamhost.com. ns1.dreamhost.com. ns2.dreamhost.com. 
