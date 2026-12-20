@@ -1,10 +1,14 @@
 {
   "name": "lhohq",
   "version": "1.0.0",
-  "description": "",
+  "description": "Polite crawler, trap detector and topic search for lhohq.info",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "crawl": "node crawl.js --rate 2",
+    "crawl:fresh": "node crawl.js --fresh --rate 2",
+    "build": "node search.js build",
+    "search": "node search.js search",
+    "topics": "node search.js topics"
   },
   "keywords": [],
   "author": "",

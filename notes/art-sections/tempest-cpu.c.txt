@@ -1,0 +1,69 @@
+/* Your CPU makes radio noise ? Use it for hidden data transmissions !
+ *
+ * On *my* system (Pentium 120) the following parameters:
+ *  1000 1000 20000 20000 60 60
+ * produce a sweeping tone on FM 87.5 MHz.
+ *
+ * Berke Durak <durakb@crit2.univ-montp2.fr>
+ * 18081999
+ */
+
+#include <stdlib.h>
+#include <stdio.h>
+
+typedef unsigned char u8;
+
+#define BUF_SIZE (1<<18)
+
+void tempest_cpu_pattern (int count, volatile int *buf, int a, int b)
+{
+   int i, j;
+   int x1, x2, x3, x4;
+
+   x1 = 0; x2 = 0; x3 = 0; x4 = 0;
+   i = 0;
+
+   while (count --) {
+      for (j = 0; j<a; j++) {
+	 x1 ^= 0x55330fff + i;
+	 x1 <<= 1;
+	 buf[i] = x1;
+	 if (++ i == BUF_SIZE) i = 0;
+      }
+
+      for (j = 0; j<b; j++) {
+	 asm ("nop"); /* this instruction is available on nearly every CPU :) */
+      }
+   }
+}
+
+int main (int argc, char **argv)
+{
+   int count1, count2;
+   int a1, b1;
+   int a2, b2;
+   int *c;
+   int a, b;
+
+   if (argc != 7) {
+      fprintf (stderr, "usage: %s a_low b_low a_high b_high count_low count_high\n");
+      exit (EXIT_FAILURE);
+   }
+
+   a1 = atoi (argv[1]);
+   b1 = atoi (argv[2]);
+   a2 = atoi (argv[3]);
+   b2 = atoi (argv[4]);
+   count1 = atoi (argv[5]);
+   count2 = atoi (argv[6]);
+
+   c = malloc (BUF_SIZE * sizeof (int));
+
+   for (;;) {
+      for (a = a1, b = b1; a < a2 && b < b2; a += (a2 - a1) >> 4, b += (b2 - b1) >>4) {
+	 tempest_cpu_pattern (count1, c, a, b);
+      }
+   }
+
+   return 0;
+}
