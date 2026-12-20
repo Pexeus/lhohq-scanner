@@ -29,3 +29,8 @@ Every source this history pass opened or tried, 20 Dec 2026 (UTC). Read as text 
 | H23 | 08:45 | https://reddit.pizzagate.hackliberty.org/r/pizzagate/5dpgmq.html | WebFetch | Archived r/pizzagate thread "Owner of LHOHQ", 18 Nov 2016. See mentions.md. |
 | H24 | 08:45 | https://discuss.urlert.com/d/lhohq.info | WebFetch (stored copy) | Short profile: "chaotic blog", DreamHost-AS, rank #223,813, since Nov 2007. No comments. |
 | H25 | 08:45 | https://starved.neocities.org | WebFetch (first 100k chars) | Neocities page that repeats "Laughing Horse's Orifice" boilerplate. Looks like a copy or spin-off of the site's text style. |
+| H26 | 08:45 | dns.google lookups for lhohq.info, 8 subdomains and both appliedchaosdynamicscontrolassociation domains | scanner on walt's Mac | Saved as raw/dns-2026-12-20.txt. See dns-whois.md. |
+| H27 | 08:45 | https://crt.sh/?q=lhohq.info&output=json | scanner on walt's Mac | 477 certs, raw/crtsh-lhohq.json. New hosts: dirty-francis, moof. |
+| H28 | 08:45 | WHOIS lhohq.info | scanner on walt's Mac | Returned only "created: 2001-06-26" (the .info TLD record, not the domain). |
+| H29 | 08:45 | https://web.archive.org/cdx/search/cdx (domain and homepages) | scanner (wayback.js) | crawl-data/wayback/cdx-domain.txt (23,152 URLs), raw/cdx-homepages.txt (1,023 homepage captures). |
+| H30 | 08:45- | Wayback yearly snapshots (id_ raw copies) | scanner (wayback.js fetch, running) | crawl-data/wayback/content.jsonl; summarised in wayback-by-year.md by build_wayback_notes.py. |

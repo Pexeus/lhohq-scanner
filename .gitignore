@@ -12,3 +12,4 @@ crawl-data/wayback/*.log
 crawl-data/content.jsonl
 crawl-data/wayback/content.jsonl
 analysis/html_mining.json
+crawl-data/octagon-pdfs/
